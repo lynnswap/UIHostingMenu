@@ -1,13 +1,13 @@
 {
-  "originHash" : "bd5932cdc03026f668172cbb49e0d7f7ad430e825f4d4677c4da18bc25aa6a12",
+  "originHash" : "97f3d4aaf30266f0d21272639593b4c92cd4663a3c4633f44369b15e8d806240",
   "pins" : [
     {
       "identity" : "abibridge",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/lynnswap/ABIBridge.git",
       "state" : {
-        "revision" : "b2a33b10970ba5f5585faceb24b285f37763a067",
-        "version" : "0.20.4"
+        "revision" : "3095a007a34804a269a4265b738a43ca0bb67642",
+        "version" : "0.21.0"
       }
     },
     {
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/p-x9/MachOKit.git",
       "state" : {
-        "revision" : "f0c6565435659aeb23369810874578d5344d13b7",
-        "version" : "0.55.0"
+        "revision" : "36ac4c9687abf01cab350b2ac0de3bd95c5f85da",
+        "version" : "0.57.0"
       }
     },
     {
@@ -78,8 +78,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/p-x9/swift-fileio.git",
       "state" : {
-        "revision" : "13a83389fb4844f279b43012c4b8d7a3f95773bf",
-        "version" : "0.15.1"
+        "revision" : "02198978c92aad9339ae2258e5d419fe366c157b",
+        "version" : "0.16.1"
       }
     },
     {

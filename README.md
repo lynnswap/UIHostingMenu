@@ -12,7 +12,7 @@ Menu content is evaluated in a detached SwiftUI hosting view.
 ## Requirements
 
 - iOS 18.4 or later
-- Swift 6.3 or later
+- Swift 6.4 or later
 
 ## Usage
 
