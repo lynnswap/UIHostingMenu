@@ -4,7 +4,7 @@
 - Run test commands from the `UIHostingMenu` repository root.
 - Run hosted Swift Testing tests with the `UIHostingMenuHostedTests` scheme in the existing `UIHostingMenu.xcworkspace`. Its unit-test target compiles the `Tests/UIHostingMenuTests` folder and links the local package; test sources are not copied. The host is the `MenuTestHost` application target in `Tools/MiniApp/MiniApp.xcodeproj`. It starts UIKit without linking UIHostingMenu, so native static dependencies are linked only by the test bundle.
 - Required local validation: run the hosted suite on the latest available iOS 18.x, 26.x, and 27.x runtimes. Run it on affected older minor runtimes when changing native runtime integration.
-- CI uses the latest stable Xcode 26 on `macos-26` and the latest Xcode 27, including prereleases, on `xcode-27`.
+- CI uses the latest Xcode 27, including prereleases, on `xcode-27` for Swift 6.4.
 - CI discovers every installed, available iOS runtime at or above the package's iOS 18.4 deployment target. Each runtime identifier gets a separate job; CI does not download additional runtimes. Use local installed runtimes to cover versions absent from CI runners.
 - Each CI job creates an iPhone supported by the selected runtime and deletes it afterward. If the build or tests fail, CI keeps the logs and any result bundle for seven days.
 - Local example commands, replacing the OS version and device name with an installed destination:
@@ -23,4 +23,4 @@
 - When changing behavior, add or update tests for the affected public behavior or bug fix.
 - Focus automated coverage on package-level `UIHostingMenu` behavior and UIKit `UIMenuElement` materialization.
 - The demo app is for sample/manual validation. Demo UI tests are not part of the required self-check for package changes unless the user explicitly asks for demo UI validation.
-- Both CI Xcode lanes are required. An unavailable Xcode or an empty supported-runtime matrix fails the job instead of skipping coverage.
+- The CI Xcode 27 lane is required. An unavailable Xcode or an empty supported-runtime matrix fails the job instead of skipping coverage.
